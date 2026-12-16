@@ -1,0 +1,6 @@
+{
+  "name": "Firstlight — Morning Inbox Triage",
+  "description": "A morning inbox triage dashboard connected to Gmail that groups recent threads into Action Needed, Waiting on Reply, and FYI Newsletters so you can clear follow-ups quickly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

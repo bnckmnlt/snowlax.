@@ -1,0 +1,27 @@
+# Dependencies & Build Outputs
+node_modules/
+build/
+dist/
+server.js
+coverage/
+
+# Local & Platform Secrets / Provisioned Configs (NEVER commit to GitHub)
+.env
+.env.*
+!.env.example
+firebase-applet-config.json
+
+# AI Studio & Browser Verification Scratch Artifacts
+.aistudio/
+.playwright-cli/
+public/assets/aistudio/
+
+# Tauri v2 Desktop Build Artifacts (optional local packaging)
+src-tauri/target/
+src-tauri/gen/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo

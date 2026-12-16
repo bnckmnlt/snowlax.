@@ -1,0 +1,17 @@
+{
+  "name": "snowlax. — Morning Inbox Triage & Career Studio",
+  "short_name": "snowlax.",
+  "description": "Calm morning Gmail inbox triage and local-first Career & Interview Studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FB",
+  "theme_color": "#0F2942",
+  "icons": [
+    {
+      "src": "/brand/snowlax-abstract-dawn-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

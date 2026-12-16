@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Firstlight — Morning Inbox Triage</title>
+    <meta
+      name="description"
+      content="A morning inbox triage dashboard connected to Gmail that groups recent threads into Action Needed, Waiting on Reply, and FYI Newsletters so you can clear follow-ups quickly."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0F2942" />
+    <meta name="application-name" content="snowlax." />
+
+    <!-- OpenGraph Social Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="snowlax." />
+    <meta property="og:title" content="Firstlight — Morning Inbox Triage" />
+    <meta
+      property="og:description"
+      content="A morning inbox triage dashboard connected to Gmail that groups recent threads into Action Needed, Waiting on Reply, and FYI Newsletters so you can clear follow-ups quickly."
+    />
+    <meta property="og:image" content="/brand/snowlax-abstract-dawn-vertical.svg" />
+
+    <!-- Twitter / X Social Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Firstlight — Morning Inbox Triage" />
+    <meta
+      name="twitter:description"
+      content="A morning inbox triage dashboard connected to Gmail that groups recent threads into Action Needed, Waiting on Reply, and FYI Newsletters so you can clear follow-ups quickly."
+    />
+    <meta name="twitter:image" content="/brand/snowlax-abstract-dawn-vertical.svg" />
+
+    <!-- Brand Favicon & Web App Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/brand/snowlax-abstract-dawn-mark.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "snowlax.",
+        "alternateName": "Firstlight — Morning Inbox Triage",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Windows, Linux (Tauri v2 compatible)",
+        "description": "Calm morning Gmail inbox triage and local-first Career & Interview Studio with Google Calendar conflict detection, PDF resume scanning, and voice-matched interview coaching.",
+        "featureList": [
+          "Morning Gmail inbox triage into Action Needed, Waiting on Reply, and FYI Newsletters",
+          "Dedicated Career & Interview Studio across Indeed, JobStreet, LinkedIn, ATS platforms, and direct company emails",
+          "Google Calendar interview slot extraction and conflict guard",
+          "XSS-safe formatted HTML email preview renderer",
+          "AI PDF resume scanner, role assessment, and voice-matched interview grammar coach",
+          "Self-serve Bring-Your-Own Google OAuth 2.0 Web Client ID onboarding"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8F9FB] text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
